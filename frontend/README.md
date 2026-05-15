@@ -69,3 +69,33 @@ adaptive-learning-path/
 │   └── requirements.txt
 │
 └── README.md
+
+# Screenshots
+
+## Main Builder UI
+
+![Main UI](./screenshots/main-ui.png)
+
+---
+
+## Edge Condition Editing
+
+![Edge Condition](./screenshots/edge-condition.png)
+
+---
+
+## Node Editing
+
+![Node Editing](./screenshots/node-editing.png)
+
+---
+
+## Save Functionality
+
+![Save Functionality](./screenshots/save-functionality.png)
+
+---
+
+## Swagger API Documentation
+
+![Swagger API](./screenshots/swagger-api.png)
