@@ -1,0 +1,41 @@
+.panel {
+
+  width: 320px;
+
+  background: white;
+
+  border-left: 1px solid #e5e7eb;
+
+  padding: 20px;
+
+  box-shadow:
+    -2px 0 5px rgba(0,0,0,0.03);
+}
+
+.input {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-top: 10px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+
+  outline: none;
+
+  box-sizing: border-box;
+}
+
+.input:focus {
+
+  border-color: #6366f1;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(99,102,241,0.1);
+}
